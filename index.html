@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            /* background-image: url(istockphoto-954768386-1024x1024.jpg); */
+            background-image: linear-gradient(90deg, red, aqua);
+
+        }
+
+
+        * {
+            padding: 0;
+            margin: 0;
+
+
+        }
+
+        .nuvbar{
+            /* width: 100%; */
+            height: 10vh;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            padding: 20px;
+            /* background-color: white; */
+            align-items: center;
+            /* background-image: linear-gradient(45deg, red, blue); */
+
+
+        }
+
+        .navlink{
+
+            display: flex;
+            gap: 40px;
+            /* width: ; */
+            list-style: none;
+            text-decoration: none;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        .navlink a{
+
+            color: white;
+            font-size: 15px;
+            text-decoration: none;
+            font-family: cursive;
+            
+        }
+
+        .nav{
+
+            width: 15vh ;
+            height: 5vh ;
+            border-radius: 5px;
+            font-family: cursive;
+        }
+
+        .nav a{
+            font-size: 15px;
+            color: black;
+        }
+
+        .nur{
+            width: 15vh;
+            height: 5vh;
+            border-radius: 5px;
+            font-family: cursive;
+            color: black;
+            background-image: linear-gradient(45deg red,blue);
+
+        }
+
+        .nur a{
+            font-size: 15px;
+            color: black;
+            background-image: linear-gradient();
+        }
+
+        .container {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+            justify-content: center;
+        }
+
+        .leftside {
+
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            justify-content: center;
+            gap: 40px;
+            width: 50%;
+
+
+
+        }
+
+        .headingtext {
+            font-family: cursive;
+            font-weight: 700;
+            font-size: 30px;
+            color: yellow;
+
+
+
+        }
+
+        .headingpara {
+            color: black;
+            font-family: cursive;
+            font-size: 15px;
+            align-items: center;
+            text-align: center;
+
+        }
+
+        .about-section {
+            width: 90%;
+            max-width: 1100px;
+            margin: 2rem auto;
+            background-color: #FFFFFF;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+            overflow: hidden; /* To contain the rounded corners */
+        }
+
+        /* --- Main Content Wrapper (Flexbox) --- */
+        .about-wrapper {
+            display: flex;
+            flex-wrap: wrap; /* Allows stacking on mobile */
+        }
+
+        /* --- Left & Right Columns --- */
+        .about-content,
+        .about-image-placeholder {
+            width: 100%; /* Default for mobile (stacked) */
+            padding: 2.5rem;
+            box-sizing: border-box;
+        }
+
+        /* --- Left Column: Content --- */
+        .about-content {
+            background-color: #F4F9F1; /* Light leafy green */
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #2C5F2D; /* Deep forest green */
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content .cta-button {
+            display: inline-block;
+            background-color: #FF8C42; /* Vibrant orange */
+            color: #FFFFFF;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .about-content .cta-button:hover {
+            background-color: #E07B3A;
+            transform: translateY(-2px);
+        }
+
+        /* --- Right Column: Image Placeholder --- */
+        .about-image-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 300px; /* Ensure it has height on mobile */
+            background-color: #EBF5E1; /* Lighter green */
+        }
+
+        .image-box {
+            width: 100%;
+            height: 100%;
+            min-height: 300px;
+            border: 3px dashed #B8D8B8; /* Dashed border */
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #557C55;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        /* --- Responsiveness (Tablet & Desktop) --- */
+        @media (min-width: 768px) {
+            .about-content,
+            .about-image-placeholder {
+                width: 50%; /* Side-by-side layout */
+            }
+
+            .image-box {
+                min-height: 400px; /* Taller for larger screens */
+            }
+        }
+        
+        /* --- Larger Desktop --- */
+        @media (min-width: 1024px) {
+             .about-content,
+            .about-image-placeholder {
+                padding: 4rem; /* More spacing on large screens */
+            }
+        }
+
+        .services-section {
+            width: 90%;
+            max-width: 1100px;
+            margin: 2rem auto;
+            background-color: #FFFFFF;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+            overflow: hidden; /* To contain the rounded corners */
+        }
+
+        /* --- Main Content Wrapper (Flexbox) --- */
+        .services-wrapper {
+            display: flex;
+            flex-wrap: wrap; /* Allows stacking on mobile */
+        }
+
+        /* --- Left & Right Columns --- */
+        .services-content,
+        .services-image-placeholder {
+            width: 100%; /* Default for mobile (stacked) */
+            padding: 2.5rem;
+            box-sizing: border-box;
+        }
+
+        /* --- Left Column: Content --- */
+        .services-content {
+            background-color: #F4F9F1; /* Light leafy green */
+        }
+
+        .services-content h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #2C5F2D; /* Deep forest green */
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .services-content p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Services List */
+        .services-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 2rem;
+        }
+        
+        .services-list li {
+            position: relative;
+            padding-left: 35px;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Custom "fruit" bullet */
+        .services-list li::before {
+            content: '🍊'; /* Orange emoji as bullet */
+            position: absolute;
+            left: 0;
+            top: 0px;
+            font-size: 1.2rem;
+        }
+
+        .services-content .cta-button {
+            display: inline-block;
+            background-color: #FF8C42; /* Vibrant orange */
+            color: #FFFFFF;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .services-content .cta-button:hover {
+            background-color: #E07B3A;
+            transform: translateY(-2px);
+        }
+
+        /* --- Right Column: Image Placeholder --- */
+        .services-image-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 300px; /* Ensure it has height on mobile */
+            background-color: #EBF5E1; /* Lighter green */
+        }
+
+        .image-box {
+            width: 100%;
+            height: 100%;
+            min-height: 300px;
+            border: 3px dashed #B8D8B8; /* Dashed border */
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #557C55;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        /* --- Responsiveness (Tablet & Desktop) --- */
+        @media (min-width: 768px) {
+            .services-content,
+            .services-image-placeholder {
+                width: 50%; /* Side-by-side layout */
+            }
+            
+            /* Ensure columns have equal height in flex */
+            .services-wrapper {
+                align-items: stretch;
+            }
+
+            .image-box {
+                min-height: 100%; /* Taller for larger screens */
+            }
+        }
+        
+        /* --- Larger Desktop --- */
+        @media (min-width: 1024px) {
+             .services-content,
+            .services-image-placeholder {
+                padding: 4rem; /* More spacing on large screens */
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<nav class="nuvbar">
+
+    <a href="index.html" style="font-family: cursive; font-size: 50px;"><img src="bird-colorful-gradient-design-vector_343694-2506-removebg-preview.png" alt="" style="width: 30%; height: 1oovh;"></a>
+
+    <ul class="navlink">
+
+        <li><a href="">home</a></li>
+        <li><a href="">contact</a></li>
+        <li><a href="#About">About as</a></li>
+        <li><a href="#Service">Services</a></li>
+
+        <button class="nav">
+            <a href="sign.html">sign in</a>
+        </button>
+        <button class="nur"><a href="login.html">login</a></button>
+
+
+
+    </ul>
+
+
+
+</nav>
+
+    <div class="container" style="display: flex;">
+
+
+        <div class="leftside">
+
+        
+        
+
+            <div class="headingtext">
+                <h1>Hello world</h1>
+
+
+            </div>
+            <div class="headingpara">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim dolorum accusantium doloremque culpa
+                    inventore iusto necessitatibus expedita ab porro repellat, molestiae et suscipit, ad quae, quod unde
+                    dolorem distinctio ipsam?</p>
+
+                   
+            </div>
+            
+        </div>
+
+    
+
+    <div class="rightside" style="position: relative;">
+
+        <img src="man-taking-break-from-work_23-2148508516-removebg-preview.png" alt="">
+        
+
+
+        </div>
+
+
+    </div>
+
+    <section class="about-section" id="About">
+        <div class="about-wrapper">
+
+            <!-- Left Column: Content -->
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p>Hello! I'm a passionate web developer with a love for creating clean, responsive, and user-friendly digital experiences. My journey in tech started with a simple "Hello World" and has grown into a full-fledged passion for building things that live on the internet.</p>
+                <p>When I'm not coding, you can find me exploring local parks, trying out new recipes (with fruity ingredients, of course!), or sketching in my notebook. I believe in continuous learning and am always excited to pick up new skills.</p>
+                <a href="#" class="cta-button">Get In Touch</a>
+            </div>
+
+            <!-- Right Column: Image Placeholder -->
+            <div class="about-image-placeholder">
+                <div class="image-box">
+                    <img src="nobita-nobi-cartoon-shizuka-minamoto-character-doraemon-character-77d42fcce52be1b0083e29e85032c6ab.png" alt="" style="width: 50%;">
+                    <span></span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="services-section" id="Service">
+        <div class="services-wrapper">
+
+            <!-- Left Column: Content -->
+            <div class="services-content">
+                <h2>Our Services</h2>
+                <p>We provide a full harvest of web solutions to help your business grow online. From the first seed of an idea to a fully ripened website, we're here to help.</p>
+                
+                <ul class="services-list">
+                    <li>Custom Web Design</li>
+                    <li>Responsive Web Development</li>
+                    <li>E-Commerce Solutions</li>
+                    <li>Search Engine Optimization (SEO)</li>
+                </ul>
+                
+                <a href="#" class="cta-button">Get a Free Quote</a>
+            </div>
+
+            <!-- Right Column: Image Placeholder -->
+            <div class="services-image-placeholder">
+                <div class="image-box">
+                    <img src="web-design-text-work-desk-surrounded-with-web-development-team-devices-projects-ideas-paper-concept-team-meeting_176814-958.avif" alt="" style="width: 100%;">
+                    <span></span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+
+</html>
